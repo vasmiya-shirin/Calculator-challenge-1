@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h1>CALCULATOR</h1>
+    <div class="container">
+        <input id="display" readonly>
+        <div >
+            <button type="button" onclick="btnClick(7)">7</button>
+            <button type="button" onclick="btnClick(8)" >8</button>
+            <button type="button" onclick="btnClick(9)">9</button>
+            <button type="button" class="operator" onclick="btnClick('/')">/</button>
+            <br>
+            <button type="button" onclick="btnClick(4)">4</button>
+            <button type="button" onclick="btnClick(5)">5</button>
+            <button type="button" onclick="btnClick(6)">6</button>
+            <button type="button" class="operator" onclick="btnClick('*')">*</button>
+            <br>
+            <button type="button" onclick="btnClick(1)">1</button>
+            <button type="button" onclick="btnClick(2)">2</button>
+            <button type="button" onclick="btnClick(3)">3</button>
+            <button type="button" class="operator" onclick="btnClick('-')">-</button>
+            <br>
+            <button type="button" onclick="btnClick('.')">.</button>
+            <button type="button" onclick="btnClick(0)">0</button>
+            <button type="button" class="equal" onclick="btnEqual()">=</button>
+            <button type="button" class="operator" onclick="btnClick('+')">+</button>
+            <br>
+            <button type="button" class="clear" onclick="btnClear()">C</button>
+        </div>
+
+
+    </div>
+    <script src="./calc.js"></script>
+</body>
+
+</html>
